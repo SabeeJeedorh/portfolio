@@ -1,3 +1,21 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --font-serif: "Fraunces", "Iowan Old Style", Palatino, serif;
+}
+
+html {
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-weight: 400;
+}
+
+.font-serif {
+  font-optical-sizing: auto;
+}
+
   
